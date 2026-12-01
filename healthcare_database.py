@@ -79,7 +79,56 @@ DOCTORS = [
     ("Dr. Ethan Clark", "General Medicine", "08:00", "16:00", "0,1,2,3,4"),
     ("Dr. Isabella Lewis", "Endocrinology", "10:00", "16:00", "0,1,2,3,4"),
     ("Dr. Noah Walker", "Dentistry", "09:00", "17:00", "0,1,2,3,4"),
-    ("Dr. Mia Hall", "ENT", "08:00", "14:00", "0,1,2,3,4")
+    ("Dr. Mia Hall", "ENT", "08:00", "14:00", "0,1,2,3,4"),
+
+    # more doctors so most specialties have more than one doctor
+    # working days: 0 = Monday ... 4 = Friday, 5 = Saturday
+    ("Dr. Grace Kim", "Cardiology", "12:00", "20:00", "0,1,2,3,4"),
+    ("Dr. Henry Patel", "Cardiology", "08:00", "12:00", "1,3"),
+    ("Dr. Lily Nguyen", "Dermatology", "13:00", "19:00", "0,2,4"),
+    ("Dr. Samuel Reed", "Neurology", "08:00", "14:00", "0,1,2,3"),
+    ("Dr. Chloe Bennett", "Pediatrics", "08:00", "16:00", "0,1,2,3,4,5"),
+    ("Dr. Lucas Moore", "Pediatrics", "14:00", "20:00", "0,1,2,3,4"),
+    ("Dr. Benjamin Scott", "Orthopedics", "10:00", "18:00", "1,2,3,4,5"),
+    ("Dr. Hannah Lee", "Gynecology", "12:00", "19:00", "0,2,4"),
+    ("Dr. Jack Turner", "Ophthalmology", "08:00", "13:00", "0,1,2,3,4"),
+    ("Dr. Zoe Adams", "Psychiatry", "13:00", "21:00", "0,1,2,3"),
+    ("Dr. Owen Hughes", "General Medicine", "07:00", "15:00", "0,1,2,3,4"),
+    ("Dr. Ella Rivera", "General Medicine", "15:00", "21:00", "0,1,2,3,4"),
+    ("Dr. Liam Foster", "General Medicine", "09:00", "13:00", "5"),
+    ("Dr. Aria Collins", "Endocrinology", "08:00", "14:00", "1,3"),
+    ("Dr. Ryan Murphy", "Dentistry", "08:00", "16:00", "0,1,2,3,4"),
+    ("Dr. Nora Price", "Dentistry", "12:00", "20:00", "2,3,4,5"),
+    ("Dr. Caleb Ward", "ENT", "11:00", "19:00", "0,1,2,3,4"),
+    ("Dr. Victoria Brooks", "Urology", "09:00", "17:00", "0,1,2,3,4"),
+    ("Dr. Julian Ross", "Oncology", "08:00", "16:00", "0,1,3"),
+    ("Dr. Maya Jenkins", "Oncology", "10:00", "18:00", "2,4"),
+
+    # even more doctors so every specialty has 4 doctors
+    ("Dr. Adrian Hayes", "Cardiology", "07:00", "13:00", "0,2,4,5"),
+    ("Dr. Leah Morgan", "Dentistry", "10:00", "18:00", "0,1,3"),
+    ("Dr. Nathan Cooper", "Dermatology", "09:00", "17:00", "1,2,3,4"),
+    ("Dr. Ruby Sanders", "Dermatology", "10:00", "14:00", "5"),
+    ("Dr. Elijah Perry", "ENT", "09:00", "17:00", "1,3,5"),
+    ("Dr. Stella Howard", "ENT", "13:00", "20:00", "0,2,4"),
+    ("Dr. Gabriel Torres", "Endocrinology", "09:00", "17:00", "0,2,4"),
+    ("Dr. Audrey Flores", "Endocrinology", "12:00", "19:00", "1,2,3"),
+    ("Dr. Leo Ramirez", "Gynecology", "08:00", "14:00", "1,3,5"),
+    ("Dr. Violet Bryant", "Gynecology", "10:00", "18:00", "0,1,2,3,4"),
+    ("Dr. Isaac Russell", "Neurology", "13:00", "20:00", "1,2,3,4"),
+    ("Dr. Penelope Griffin", "Neurology", "09:00", "15:00", "0,2,4,5"),
+    ("Dr. Thomas Butler", "Oncology", "09:00", "17:00", "0,1,2,3,4"),
+    ("Dr. Claire Simmons", "Oncology", "12:00", "18:00", "1,3,5"),
+    ("Dr. Wyatt Foster", "Ophthalmology", "09:00", "17:00", "1,2,3,4,5"),
+    ("Dr. Hazel Powell", "Ophthalmology", "13:00", "19:00", "0,2,4"),
+    ("Dr. Dylan Long", "Orthopedics", "07:00", "15:00", "0,1,2,3,4"),
+    ("Dr. Aurora Patterson", "Orthopedics", "12:00", "20:00", "0,2,4"),
+    ("Dr. Jacob Barnes", "Pediatrics", "10:00", "18:00", "1,2,3,4,5"),
+    ("Dr. Lucy Henderson", "Psychiatry", "08:00", "16:00", "0,1,2,3,4"),
+    ("Dr. Miles Coleman", "Psychiatry", "10:00", "15:00", "4,5"),
+    ("Dr. Sarah Jenkins", "Urology", "08:00", "14:00", "0,1,2,3"),
+    ("Dr. Connor Bell", "Urology", "12:00", "20:00", "1,2,3,4"),
+    ("Dr. Naomi Wood", "Urology", "09:00", "13:00", "5")
 ]
 
 
