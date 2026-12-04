@@ -1,0 +1,124 @@
+/* RECOMMENDATIONS PAGE */
+
+.recommendations-header {
+    margin-bottom: 30px;
+}
+
+.recommendations-header h1 {
+    color: #304b70;
+    font-size: 30px;
+}
+
+.recommendations-header p {
+    color: #718096;
+}
+
+
+/* PREFERENCES */
+
+.preference-summary {
+    background: #eaf2fa;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.preference-summary h2 {
+    color: #304b70;
+    margin-top: 0;
+}
+
+.preference-summary p {
+    color: #53677e;
+    margin-bottom: 8px;
+}
+
+
+/* RECOMMENDATION RESULTS */
+
+.recommendation-section h2 {
+    color: #304b70;
+}
+
+.results-description {
+    color: #718096;
+    margin-bottom: 20px;
+}
+
+.recommendation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+
+/* APPOINTMENT CARDS */
+
+.recommendation-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    border-top: 4px solid #8bb9df;
+}
+
+.recommendation-card h3 {
+    color: #304b70;
+    margin-top: 15px;
+}
+
+.recommendation-card p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.match-label {
+    display: inline-block;
+    background: #e1f2e8;
+    color: #34764b;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.appointment-detail {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    color: #53677e;
+}
+
+
+/* BOOKING BUTTON */
+
+.recommendation-btn {
+    display: block;
+    text-align: center;
+    background: #304b70;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.recommendation-btn:hover {
+    background: #203754;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .recommendation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+}

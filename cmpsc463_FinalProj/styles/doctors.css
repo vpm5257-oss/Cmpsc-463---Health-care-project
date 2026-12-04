@@ -1,0 +1,124 @@
+/* DOCTOR LISTING PAGE */
+
+.doctors-header {
+    margin-bottom: 30px;
+}
+
+.doctors-header h1 {
+    color: #304b70;
+    font-size: 30px;
+}
+
+.doctors-header p {
+    color: #718096;
+}
+
+
+/* SEARCH AND FILTER */
+
+.doctor-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.doctor-filters input,
+.doctor-filters select {
+    padding: 14px;
+    border: 1px solid #ccd6e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+}
+
+.doctor-filters input {
+    flex: 1;
+}
+
+.doctor-filters select {
+    min-width: 210px;
+}
+
+
+/* DOCTOR GRID */
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+}
+
+
+/* DOCTOR CARDS */
+
+.doctor-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    border-top: 4px solid #8bb9df;
+    transition: transform 0.2s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-4px);
+}
+
+.doctor-card h3 {
+    color: #304b70;
+    margin-top: 0;
+}
+
+.doctor-card p {
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+
+/* BOOKING BUTTON */
+
+.doctor-book-btn {
+    display: inline-block;
+    background: #304b70;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.doctor-book-btn:hover {
+    background: #203754;
+}
+
+
+/* NO RESULTS */
+
+#noDoctors {
+    color: #718096;
+    padding: 20px 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .doctor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .doctor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-filters {
+        flex-direction: column;
+    }
+
+    .doctor-filters select {
+        width: 100%;
+    }
+}

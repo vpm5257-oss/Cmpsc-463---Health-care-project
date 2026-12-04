@@ -1,0 +1,145 @@
+.appointments-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.appointments-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.appointments-header p {
+    color: #777;
+}
+
+.book-button {
+    background-color: #2878c8;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.book-button:hover {
+    background-color: #1d5f9e;
+}
+
+.appointment-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.summary-card h3 {
+    font-size: 28px;
+    color: #2878c8;
+    margin-bottom: 8px;
+}
+
+.summary-card p {
+    color: #777;
+}
+
+.appointments-section h2 {
+    margin-bottom: 20px;
+}
+
+.appointments-list {
+    display: grid;
+    gap: 18px;
+}
+
+.appointment-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.appointment-info h3 {
+    margin-bottom: 8px;
+    color: #263747;
+}
+
+.appointment-info p {
+    color: #777;
+    margin: 5px 0;
+}
+
+.appointment-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.status-upcoming {
+    background: #e1f2e8;
+    color: #27834b;
+}
+
+.status-completed {
+    background: #e7eef9;
+    color: #3567a5;
+}
+
+.status-cancelled {
+    background: #fde8e8;
+    color: #c03939;
+}
+
+.cancel-button {
+    background: #fff;
+    color: #d64545;
+    border: 1px solid #d64545;
+    padding: 9px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.cancel-button:hover {
+    background: #d64545;
+    color: white;
+}
+
+.empty-message {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    color: #777;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .appointments-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .appointment-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Doctors</title>
+
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/doctors.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <img src="../images/MedicalStarIcon.png"
+                 alt="Medical Logo">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="booking.html">Book Appointment</a>
+            <a href="doctors.html" class="active">Doctors</a>
+            <a href="appointments.html">My Appointments</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </nav>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="doctors-header">
+            <h1>Find Your Doctor</h1>
+
+            <p>
+                Browse our doctors and find the right
+                specialist for your healthcare needs.
+            </p>
+        </div>
+
+
+        <!-- SEARCH AND FILTER -->
+        <div class="doctor-filters">
+
+            <input
+                type="text"
+                id="doctorSearch"
+                placeholder="Search by doctor name...">
+
+            <select id="specialtyFilter">
+
+                <option value="">All Specialties</option>
+                <option value="Cardiology">Cardiology</option>
+                <option value="Dermatology">Dermatology</option>
+                <option value="Neurology">Neurology</option>
+                <option value="Pediatrics">Pediatrics</option>
+                <option value="General Medicine">General Medicine</option>
+
+            </select>
+
+        </div>
+
+
+        <!-- DOCTOR CARDS -->
+        <h2>Available Doctors</h2>
+
+        <div id="doctorList" class="doctor-grid">
+
+            <!-- JavaScript will insert doctor cards here -->
+
+        </div>
+
+        <p id="noDoctors" hidden>
+            No doctors found. Try another search.
+        </p>
+
+    </main>
+
+
+    <script src="../js/doctors.js"></script>
+
+</body>
+</html>

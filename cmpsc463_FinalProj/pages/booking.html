@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Appointment</title>
+
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/booking.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <img src="../images/MedicalStarIcon.png"
+                 alt="Medical Logo">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="booking.html" class="active">Book Appointment</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointments.html">My Appointments</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </nav>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="booking-container">
+
+            <h1>Schedule an Appointment</h1>
+
+            <p class="booking-description">
+                Please fill in the information below
+                to request your doctor appointment.
+            </p>
+
+            <form id="bookingForm">
+
+                <!-- PATIENT INFORMATION -->
+                <h2>Patient Information</h2>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter phone number"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <!-- APPOINTMENT DETAILS -->
+                <h2>Appointment Details</h2>
+
+                <div class="form-group">
+                    <label for="specialty">
+                        Medical Specialty
+                    </label>
+
+                    <select id="specialty"
+                            name="specialty"
+                            required>
+
+                        <option value="">Select a specialty</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Dermatology">Dermatology</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="General Medicine">General Medicine</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="doctor">Preferred Doctor</label>
+
+                    <select id="doctor" name="doctor" required>
+
+                        <option value="">Select a doctor</option>
+
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">Appointment Date</label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Appointment Time</label>
+
+                        <select id="time" name="time" required>
+
+                            <option value="">Select a time</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- REASON FOR VISIT -->
+                <div class="form-group">
+
+                    <label for="reason">Reason for Visit</label>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="4"
+                        placeholder="Briefly describe the reason for your visit..."
+                        required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    Submit Appointment Request
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="../js/booking.js"></script>
+    <script src="../js/doctors.js"></script>
+
+
+</body>
+</html>
