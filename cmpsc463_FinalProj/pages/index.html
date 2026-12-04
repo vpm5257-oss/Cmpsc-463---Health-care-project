@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Medical Appointment System</title>
+
+    <!-- CSS files -->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/dashboard.css">
+    
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <img src="../images/MedicalStarIcon.png" alt="Medical Logo">
+        </div>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="booking.html">Book Appointment</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointments.html">My Appointments</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </nav>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+            <h1>Welcome to Your Health Portal!</h1>
+
+            <p>
+                Manage your healthcare appointments
+                and find the right doctors for your needs.
+            </p>
+
+            <a href="booking.html" class="book-btn">
+                Book an Appointment
+            </a>
+
+        </section>
+
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="dashboard-stats">
+
+            <div class="stat-card">
+                <h3>Upcoming Appointments</h3>
+                <p class="stat-number">02</p>
+                <span>Scheduled visits</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Available Doctors</h3>
+                <p class="stat-number">12</p>
+                <span>Ready to help you</span>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed Visits</h3>
+                <p class="stat-number">05</p>
+                <span>Your previous visits</span>
+            </div>
+
+        </section>
+
+
+        <!-- FIND A DOCTOR -->
+        <section class="doctor-search">
+
+            <h2>Find a Doctor</h2>
+
+            <p>
+                Search for a doctor based on their name
+                or medical specialty.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="doctorSearch"
+                    placeholder="Enter doctor name or specialty..."
+                >
+
+                <a href="doctors.html" class="search-btn">
+                    Search Doctors
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- POPULAR SPECIALTIES -->
+        <section class="specialties" id="specialties">
+
+            <h2>Popular Specialties</h2>
+
+            <div class="specialty-container">
+
+                <div class="specialty-card">
+                    <h3>Cardiology</h3>
+                    <p>Heart health and treatment.</p>
+                </div>
+
+                <div class="specialty-card">
+                    <h3>Dermatology</h3>
+                    <p>Skin health and care.</p>
+                </div>
+
+                <div class="specialty-card">
+                    <h3>Neurology</h3>
+                    <p>Brain and nervous system.</p>
+                </div>
+
+                <div class="specialty-card">
+                    <h3>Pediatrics</h3>
+                    <p>Healthcare for children.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UPCOMING APPOINTMENTS -->
+        <section class="upcoming-appointments">
+
+            <h2>Your Upcoming Appointments</h2>
+
+            <div class="appointment-card">
+
+                <div>
+                    <h3>Appointment Information</h3>
+                    <p>Your upcoming appointments will appear here.</p>
+                </div>
+
+                <a href="appointments.html">
+                    View All
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
+

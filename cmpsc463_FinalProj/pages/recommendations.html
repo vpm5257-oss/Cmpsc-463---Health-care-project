@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recommended Appointments</title>
+
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/recommendations.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="logo">
+            <img src="../images/MedicalStarIcon.png"
+                 alt="Medical Logo">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="booking.html">Book Appointment</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointments.html">My Appointments</a>
+            <a href="recommendations.html" class="active">
+                Recommendations
+            </a>
+            <a href="admin.html">Admin Dashboard</a>
+        </nav>
+
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="recommendations-header">
+
+            <h1>Recommended Appointments</h1>
+
+            <p>
+                Explore appointment options that match
+                your healthcare preferences.
+            </p>
+
+        </div>
+
+
+        <!-- FILTER SUMMARY -->
+        <section class="preference-summary">
+
+            <h2>Your Preferences</h2>
+
+            <p>
+                Specialty:
+                <strong id="selectedSpecialty">Cardiology</strong>
+            </p>
+
+            <p>
+                Preferred Time:
+                <strong>Morning</strong>
+            </p>
+
+        </section>
+
+
+        <!-- RESULTS -->
+        <section class="recommendation-section">
+
+            <h2>Available Appointments</h2>
+
+            <p class="results-description">
+                Here are some appointment options for you.
+            </p>
+
+            <div id="recommendationList"
+                 class="recommendation-grid">
+
+                <!-- JavaScript inserts recommendations here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/doctors.js"></script>
+    <script src="../js/recommendations.js"></script>
+
+</body>
+</html>

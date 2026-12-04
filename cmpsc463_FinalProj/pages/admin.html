@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="../images/MedicalStarIcon.png" alt="Medical Logo">
+            <h2>HealthCare</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="booking.html">Book Appointment</a>
+            <a href="doctors.html">Find Doctors</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="appointments.html">My Appointments</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="admin-header">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Overview of the healthcare appointment system.</p>
+            </div>
+            <span class="admin-label">Administrator</span>
+        </header>
+
+        <!-- Statistics -->
+        <section class="admin-stats">
+            <div class="admin-stat-card">
+                <h3 id="totalAppointments">0</h3>
+                <p>Total Appointments</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="pendingAppointments">0</h3>
+                <p>Upcoming Appointments</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="totalDoctors">0</h3>
+                <p>Doctors</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="totalPatients">0</h3>
+                <p>Patients</p>
+            </div>
+        </section>
+
+        <!-- Recent Appointments -->
+        <section class="admin-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Appointments</h2>
+                    <p>Review appointment activity.</p>
+                </div>
+            </div>
+
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Patient</th>
+                            <th>Doctor</th>
+                            <th>Specialty</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminAppointments">
+                        <!-- JavaScript fills this table -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Doctors Overview -->
+        <section class="admin-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Doctors Overview</h2>
+                    <p>Doctors currently listed in the system.</p>
+                </div>
+            </div>
+
+            <div id="adminDoctors" class="admin-doctors-grid">
+                <!-- JavaScript fills this section -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/doctors.js"></script>
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>
