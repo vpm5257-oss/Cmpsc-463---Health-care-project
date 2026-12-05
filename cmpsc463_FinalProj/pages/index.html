@@ -27,7 +27,6 @@
             <a href="index.html" class="active">Home</a>
             <a href="booking.html">Book Appointment</a>
             <a href="doctors.html">Doctors</a>
-            <a href="appointments.html">My Appointments</a>
             <a href="recommendations.html">Recommendations</a>
             <a href="admin.html">Admin Dashboard</a>
         </nav>
@@ -60,106 +59,43 @@
 
             <div class="stat-card">
                 <h3>Upcoming Appointments</h3>
-                <p class="stat-number">02</p>
+                <p class="stat-number" id="upcomingCount">0</p>
                 <span>Scheduled visits</span>
             </div>
 
             <div class="stat-card">
                 <h3>Available Doctors</h3>
-                <p class="stat-number">12</p>
+                <p class="stat-number" id="availableDoctorsCount">0</p>
                 <span>Ready to help you</span>
             </div>
 
             <div class="stat-card">
                 <h3>Completed Visits</h3>
-                <p class="stat-number">05</p>
+                <p class="stat-number" id="completedCount">0</p>
                 <span>Your previous visits</span>
             </div>
 
         </section>
 
 
-        <!-- FIND A DOCTOR -->
-        <section class="doctor-search">
-
-            <h2>Find a Doctor</h2>
-
-            <p>
-                Search for a doctor based on their name
-                or medical specialty.
-            </p>
-
-            <div class="search-box">
-
-                <input
-                    type="text"
-                    id="doctorSearch"
-                    placeholder="Enter doctor name or specialty..."
-                >
-
-                <a href="doctors.html" class="search-btn">
-                    Search Doctors
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- POPULAR SPECIALTIES -->
-        <section class="specialties" id="specialties">
-
-            <h2>Popular Specialties</h2>
-
-            <div class="specialty-container">
-
-                <div class="specialty-card">
-                    <h3>Cardiology</h3>
-                    <p>Heart health and treatment.</p>
-                </div>
-
-                <div class="specialty-card">
-                    <h3>Dermatology</h3>
-                    <p>Skin health and care.</p>
-                </div>
-
-                <div class="specialty-card">
-                    <h3>Neurology</h3>
-                    <p>Brain and nervous system.</p>
-                </div>
-
-                <div class="specialty-card">
-                    <h3>Pediatrics</h3>
-                    <p>Healthcare for children.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- UPCOMING APPOINTMENTS -->
-        <section class="upcoming-appointments">
-
+        <section class="home-appointments upcoming-appointments" id="upcoming-appointments">
             <h2>Your Upcoming Appointments</h2>
-
-            <div class="appointment-card">
-
-                <div>
-                    <h3>Appointment Information</h3>
-                    <p>Your upcoming appointments will appear here.</p>
-                </div>
-
-                <a href="appointments.html">
-                    View All
-                </a>
-
+            <div id="upcomingAppointmentsList" class="home-appointment-list" aria-live="polite">
+                <p class="empty-message">Loading appointments...</p>
             </div>
+        </section>
 
+        <section class="home-appointments" id="appointment-history">
+            <h2>Appointment History</h2>
+            <div id="appointmentHistoryList" class="home-appointment-list" aria-live="polite">
+                <p class="empty-message">Loading appointment history...</p>
+            </div>
         </section>
 
     </div>
 
+    <script src="../js/api.js"></script>
+    <script src="../js/appointments.js"></script>
 </body>
 </html>
 

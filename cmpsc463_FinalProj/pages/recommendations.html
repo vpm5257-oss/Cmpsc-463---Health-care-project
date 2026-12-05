@@ -26,7 +26,6 @@
             <a href="index.html">Home</a>
             <a href="booking.html">Book Appointment</a>
             <a href="doctors.html">Doctors</a>
-            <a href="appointments.html">My Appointments</a>
             <a href="recommendations.html" class="active">
                 Recommendations
             </a>
@@ -51,20 +50,40 @@
         </div>
 
 
-        <!-- FILTER SUMMARY -->
+        <!-- PREFERENCE FORM -->
         <section class="preference-summary">
+            <h2>Choose Your Preferences</h2>
+            <form id="recommendationForm">
+                <div class="form-group">
+                    <label for="recommendationSpecialty">Medical Specialty</label>
+                    <select id="recommendationSpecialty" required>
+                        <option value="">Loading specialties...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="recommendationDate">Preferred Date (optional)</label>
+                    <input type="date" id="recommendationDate">
+                </div>
+                <div class="form-group">
+                    <label for="recommendationTimeOfDay">Time of Day</label>
+                    <select id="recommendationTimeOfDay">
+                        <option value="">Any time</option>
+                        <option value="morning">Morning</option>
+                        <option value="afternoon">Afternoon</option>
+                        <option value="evening">Evening</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="preferredTime">Preferred Time (optional)</label>
+                    <input type="time" id="preferredTime">
+                </div>
+                <button type="submit" class="recommendation-btn">Find Recommendations</button>
+            </form>
 
             <h2>Your Preferences</h2>
 
-            <p>
-                Specialty:
-                <strong id="selectedSpecialty">Cardiology</strong>
-            </p>
-
-            <p>
-                Preferred Time:
-                <strong>Morning</strong>
-            </p>
+            <p>Specialty: <strong id="selectedSpecialty">Loading...</strong></p>
+            <p>Preferred Time: <strong id="selectedTime">Any time</strong></p>
 
         </section>
 
@@ -90,7 +109,7 @@
     </main>
 
 
-    <script src="../js/doctors.js"></script>
+    <script src="../js/api.js"></script>
     <script src="../js/recommendations.js"></script>
 
 </body>
